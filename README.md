@@ -2,32 +2,36 @@
 
 # ai-drama-production
 
-A free skill for Claude Code and Codex. Use at the start of any multi-episode AI-generated drama, short film or series, and whenever you are unsure which step or which skill comes next. Gives the step order from script to release, the gates between steps (asset completeness, cost approval, fresh-context review), a shot ledger, and a blind-audience review of the finished cut.
+A free skill for **any AI agent that can use your computer** (Claude Code, Codex, Antigravity, Doubao Desktop Work Mode, etc.). Use at the start of any multi-episode AI-generated drama, short film or series, and whenever you are unsure which step or which skill comes next. Gives the step order from script to release, the gates between steps (asset completeness, cost approval, fresh-context review), a shot ledger, and a blind-audience review of the finished cut.
 
-It is plain text. There are no scripts to run and nothing is sent anywhere.
+It is plain text. There are no hidden scripts to execute and nothing is sent anywhere.
 
-## Example output
+## Install in 10 seconds (no GitHub skills needed)
 
-To be added with the video for this skill.
+You do **not** need to know Git or command lines. Open any AI agent you already use and send this one sentence:
 
-## Video
+> `Please download the ai-drama-production skill from https://github.com/YangGao2023/ai-drama-production-skill and install the ai-drama-production folder into your active skills directory (such as ~/.claude/skills, ~/.codex/skills, or ~/.gemini/config/skills), then tell me when you are ready.`
 
-Coming soon.
-
-## Install
+<details>
+<summary>Option 2: Manual install (for developers)</summary>
 
 Claude Code:
-
-```
+```bash
 git clone https://github.com/YangGao2023/ai-drama-production-skill
 cp -r ai-drama-production-skill/ai-drama-production ~/.claude/skills/
 ```
 
-Codex: copy the same folder into `~/.codex/skills/`. On Windows, copy it into the `.claude\skills` or `.codex\skills` folder in your user directory. Start a new agent session, then ask for the task in plain words.
+Codex: copy the same folder into `~/.codex/skills/`. On Windows, copy it into `.claude\skills` or `.codex\skills` in your user directory, then start a new session.
+
+</details>
+
+## Example output & video
+
+Coming soon.
 
 ## More skills
 
-This skill is one of a full set for making videos with AI: script, shot prompts, acting, editing, covers, publishing and review. See [ai-video-skills](https://github.com/YangGao2023/ai-video-skills).
+This skill is one of a full set for making videos with AI: breaking down viral hits into your own skills, tech explainers, scripts, shot prompts, acting, editing, covers, publishing and review. See [ai-video-skills](https://github.com/YangGao2023/ai-video-skills).
 
 ## Run this skill from your phone: YAAH
 
